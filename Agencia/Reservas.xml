@@ -1,0 +1,53 @@
+<Agencia>
+  <Clientes>
+    <Cliente>
+      <DNI>101</DNI>
+      <Nombre>Ana</Nombre>
+    </Cliente>
+    <Cliente>
+      <DNI>102</DNI>
+      <Nombre>Carlos</Nombre>
+    </Cliente>
+    <Cliente>
+      <DNI>103</DNI>
+      <Nombre>Lucía</Nombre>
+    </Cliente>
+  </Clientes>
+
+  <Viajes>
+    <Viaje>
+      <ID>1</ID>
+      <Destino>Madrid</Destino>
+    </Viaje>
+    <Viaje>
+      <ID>2</ID>
+      <Destino>Roma</Destino>
+    </Viaje>
+    <Viaje>
+      <ID>3</ID>
+      <Destino>París</Destino>
+    </Viaje>
+    <Viaje>
+      <ID>4</ID>
+      <Destino>Berlín</Destino>
+    </Viaje>
+  </Viajes>
+
+  <Reservas>
+    <Reserva>
+      <DNI>101</DNI>
+      <ID>1</ID>
+      <Estado>Confirmada</Estado>
+    </Reserva>
+    <Reserva>
+      <DNI>101</DNI>
+      <ID>3</ID>
+      <Estado>Pendiente</Estado>
+    </Reserva>
+    <Reserva>
+      <DNI>102</DNI>
+      <ID>2</ID>
+      <Estado>Confirmada</Estado>
+    </Reserva>
+  </Reservas>
+</Agencia>
